@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marmitaria Gandra | Sabor de Casa, Praticidade de Chef</title>
+    <meta name="description" content="Marmitas gourmet e fit com o melhor custo-benefício.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="glass">
+        <div class="logo">Marmitaria Gandra</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#planos">Planos</a></li>
+            <li><a href="#cardapio">Cardápio</a></li>
+            <li><a href="#beneficios">Vantagens</a></li>
+        </ul>
+        <a href="https://wa.me/5565992013812" class="btn btn-primary" target="_blank">Pedir Agora</a>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="container hero reveal">
+            <div class="hero-content">
+                <h1>Comida de verdade, pronta em minutos.</h1>
+                <p>Marmitas caseiras balanceadas, feitas com ingredientes frescos e carinho de mãe. Escolha seu plano e receba em casa ou no escritório.</p>
+                <div style="display:flex; gap: 1rem;">
+                    <a href="#planos" class="btn btn-primary">Ver Nossos Planos</a>
+                    <a href="#cardapio" class="btn btn-secondary">Cardápio da Semana</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/hero_marmita.png" alt="Marmita Saudável Gandra" id="main-hero-img">
+                <div class="badge">
+                    <span>A PARTIR DE</span>
+                    <p>R$16</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plans Section -->
+        <section id="planos" class="container plans reveal">
+            <div class="section-title">
+                <h2>Planos de Alimentação</h2>
+                <p>Economize tempo e dinheiro com nossos pacotes pré-pagos.</p>
+            </div>
+
+            <div class="toggle-container">
+                <span id="label-normal" style="font-weight: 700; color: var(--primary);">Marmita Tradicional</span>
+                <div class="toggle" id="plan-toggle"></div>
+                <span id="label-fit" style="color: var(--text-muted);">Linha Fit</span>
+            </div>
+
+            <div class="plans-grid" id="plans-container">
+                <!-- Cards will be populated by JS -->
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="cardapio" class="menu-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Cardápio da Semana</h2>
+                    <p>Variedade e sabor todos os dias.</p>
+                </div>
+
+                <div class="menu-tabs" id="menu-tabs">
+                    <button class="tab-btn active" data-day="segunda">Segunda</button>
+                    <button class="tab-btn" data-day="terca">Terça</button>
+                    <button class="tab-btn" data-day="quarta">Quarta</button>
+                    <button class="tab-btn" data-day="quinta">Quinta</button>
+                    <button class="tab-btn" data-day="sexta">Sexta</button>
+                </div>
+
+                <div class="menu-display container glass" id="menu-content">
+                    <!-- Content populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits & Details -->
+        <section id="beneficios" class="container benefits">
+            <div class="section-title">
+                <h2>Por que a Gandra?</h2>
+                <p>Muito mais que uma quentinha, um estilo de vida.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <span class="benefit-icon">🏢</span>
+                    <h3>Ideal para Empresas</h3>
+                    <p>Entregamos no seu escritório no horário do almoço. Praticidade para sua equipe.</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">🎁</span>
+                    <h3>Clube de Fidelidade</h3>
+                    <p>Assinantes do plano mensal recebem brindes e surpresas exclusivas toda semana.</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">🥑</span>
+                    <h3>Foco em Saúde</h3>
+                    <p>Opções Fit com maior teor de proteína e legumes selecionados da estação.</p>
+                </div>
+            </div>
+
+            <div class="glass" style="padding: 3rem; margin-top: 4rem; text-align: center;">
+                <h3>🔥 Especial de Final de Semana</h3>
+                <p style="margin: 1rem 0 2rem; color: var(--text-muted);">Sábados e Domingos com cardápio premium (Churrasco, Feijoada Especial e mais!)</p>
+                <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                    <div style="text-align: center;">
+                        <span style="font-weight: 700;">AVULSA</span>
+                        <p style="font-size: 1.5rem; color: var(--primary);">R$ 22,00</p>
+                    </div>
+                    <div style="text-align: center; border-left: 1px solid #ddd; padding-left: 2rem;">
+                        <span style="font-weight: 700;">COMBO SÁB + DOM</span>
+                        <p style="font-size: 1.5rem; color: var(--primary);">R$ 42,00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Testimonials -->
+        <section id="depoimentos" class="container reveal" style="padding: 6rem 0;">
+            <div class="section-title">
+                <h2>O que dizem nossos clientes</h2>
+                <p>A satisfação de quem já provou o tempero da Gandra.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="plan-card glass testimonial">
+                    <p>"Melhor marmita da região! O tempero é suave e a comida chega sempre quentinha. O plano mensal facilitou muito minha vida."</p>
+                    <div style="margin-top: 1.5rem; display: flex; align-items: center; gap: 1rem; text-align: left;">
+                        <div style="width: 40px; height: 40px; background: #ddd; border-radius: 50%;"></div>
+                        <div>
+                            <strong style="display: block;">Ricardo Silva</strong>
+                            <small style="color: var(--text-muted);">Empresário</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="plan-card glass testimonial">
+                    <p>"A linha Fit é incrível. Muita proteína e legumes de verdade, nada daquelas comidas sem gosto. Super recomendo!"</p>
+                    <div style="margin-top: 1.5rem; display: flex; align-items: center; gap: 1rem; text-align: left;">
+                        <div style="width: 40px; height: 40px; background: #ddd; border-radius: 50%;"></div>
+                        <div>
+                            <strong style="display: block;">Mariana Costa</strong>
+                            <small style="color: var(--text-muted);">Personal Trainer</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="plan-card glass testimonial">
+                    <p>"O atendimento pelo WhatsApp é muito rápido e as entregas são pontuais. Não fico mais sem meu plano semanal."</p>
+                    <div style="margin-top: 1.5rem; display: flex; align-items: center; gap: 1rem; text-align: left;">
+                        <div style="width: 40px; height: 40px; background: #ddd; border-radius: 50%;"></div>
+                        <div>
+                            <strong style="display: block;">João Pedro</strong>
+                            <small style="color: var(--text-muted);">Arquiteto</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Marmitaria Gandra. Feito com ❤️ para você.</p>
+            <p style="font-size: 0.85rem; margin-top: 1rem; color: #94a3b8;">Av. Principal, 1000 - Centro | Atendimento via WhatsApp</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5565992013812" class="whatsapp-float" target="_blank">
+        <svg fill="#ffffff" width="30px" height="30px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217s.231.006.332.012c.109.006.252-.041.397.308.145.348.491 1.201.536 1.288.044.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.101-.177.211-.077.383a5.256 5.256 0 0 0 1.037 1.288c.433.386.8.63 1.216.804.145.061.275.051.376-.058.101-.11.448-.521.564-.694.115-.173.231-.144.39-.087s1.012.477 1.186.564c.173.087.289.13.332.202.045.072.045.419-.1.824zm-3.423-11.416c-4.418 0-8 3.582-8 8 0 1.5.42 2.9 1.14 4.09l-1.21 4.417 4.54-1.192c1.233.729 2.662 1.155 4.192 1.155 4.418 0 8-3.582 8-8s-3.582-8-8-8zm.014 14.542c-1.24 0-2.409-.34-3.417-.933l-.246-.144-2.541.667.681-2.484-.158-.252a6.51 6.51 0 0 1-1.02-3.411c0-3.606 2.934-6.542 6.545-6.542 3.606 0 6.541 2.935 6.542 6.542 0 3.607-2.936 6.542-6.541 6.542z"/></svg>
+    </a>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
